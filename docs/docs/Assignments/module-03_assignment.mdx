@@ -28,7 +28,7 @@ An important first step of riverscape assessment and reading riverscapes is to u
 
 You will be assessing watershed context and calculating a variety of morphometrics for the Logan River Watershed as well as a watershed of your choosing. To do so you will leverage [Riverscapes Context](https://tools.riverscapes.net/rscontext) Riverscapes Projects (see Resources below), which provides a quick and easy way to get the watershed boundary, DEM, and drainage network lines, PRISM precipitation rasters, etc. in addition to other contextual GIS datasets. You will interact with these projects using the [Riverscapes Viewer](https://viewer.riverscapes.net) for QGIS (or ArcPro).
 
-On your website, please make a web-page for [module 3](/Course_Topics/module-03) (this is what you'll turn in for Canvas for the Logan River Watershed (a 10 digit HUC - [1601020303](https://data.riverscapes.net/p/d3091282-1525-47cb-b73d-e32f461cc3fe/)) and another watershed that you select). Your page should have sections for the Logan River and your chosen waterhed, with headings for each of the assignment tasks listed below. I describe the bare minimum you need to include in each task on your page, but you may want to provide additional context. Briefly explain your methods as well, including how you calculated each of your metrics/values. Make sure all questions are answered. After calculating morphometrics for both watersheds, please include a brief discussion comparing and contrasting the two watersheds based on your calculated metrics.
+On your website, please make a web-page for Module 3 (this is what you'll turn in for Canvas for the Logan River Watershed (a 10 digit HUC - [1601020303](https://data.riverscapes.net/p/d3091282-1525-47cb-b73d-e32f461cc3fe/)) and another watershed that you select). Your page should have sections for the Logan River and your chosen watershed, with headings for each of the assignment tasks listed below. I describe the bare minimum you need to include in each task on your page, but you may want to provide additional context. Briefly explain your methods as well, including how you calculated each of your metrics/values. Make sure all questions are answered. After calculating morphometrics for both watersheds, please include a brief discussion comparing and contrasting the two watersheds based on your calculated metrics.
 
 ------
 
@@ -49,12 +49,12 @@ The instructions below are for the Logan River Watershed. You will repeat the sa
 
 ### 2 - Longitudinal Profile
 
-1. Produce a **longitudinal profile** graph (distance (meters) vs. elevation (meters)) by pulling a elevation profile of the Logan River from Franklin Basin (around  [42.0353,-111.599127](https://goo.gl/maps/qHmhTkBy8H4w7BdK7)) down to mouth (around [41.741216, -111.938460](https://goo.gl/maps/vKCdUaMe1im98wTL8)). You will repeat this for the mainstem river of your chosen watershed.
+1. Produce a **longitudinal profile** graph (distance (meters) vs. elevation (meters)) by pulling a elevation profile of the Logan River from Franklin Basin (around  [42.0353,-111.599127](https://goo.gl/maps/qHmhTkBy8H4w7BdK7)) down to mouth (around [41.741216, -111.938460](https://goo.gl/maps/vKCdUaMe1im98wTL8)). You will repeat this for the mainstem river of your chosen watershed. (There are many ways to accomplish one, but a quick and easy method in QGIS is highlighted in a video below.)
 2. What is the **base-level control** of Logan River today (the feature and its elevation)?
 3. What was the **base-level control** of the Logan River about 18,000 years ago (feature and elevation)? **Logan River Watershed ONLY**
 4. What is the **mainstem length** of the  Logan River in kilometers?
 5. What is the **concavity** (show calculation)?
-6. Label any **knickpoints** (if present) and pose a working hypothesis about the controls?
+6. Label any **knickpoints** (if present) and pose a working hypothesis about the controls.
 
 ### 3 - Catchment Morphometrics
 
@@ -71,7 +71,7 @@ For both watersheds:
 
 ### 4 - Stream Order
 
-For the perennial drainage network of both watersheds:
+For the _perennial_ drainage network of both watersheds:
 1. What is the **stream order** at mainstem river's mouth?
 2. What is the **stream order** of Temple Fork at its mouth? **Logan River Watershed ONLY**
 3. What is the **stream order** of Beaver Creek? **Logan River Watershed ONLY**
@@ -93,7 +93,7 @@ If you are interested in other Riverscapes Projects for the Logan River, see [he
 
 <ToolsWrapper
   cards={[{
-    title: 'Riverscapes Context for HUC 1601020303 for WATS 6900/6155',
+    title: 'Riverscapes Context for Logan River',
     logoUrl: 'https://cdn.riverscapes.net/icons/consortium/consortium.svg',
     toolUrl: 'https://data.riverscapes.net/rv/d3091282-1525-47cb-b73d-e32f461cc3fe',
     description: 'View in Riverscapes Web Viewer',
@@ -106,42 +106,25 @@ If you are interested in other Riverscapes Projects for the Logan River, see [he
 
 #### Open Riverscapes Project in GIS with Riverscapes Viewer
 
-
-<YouTubeEmbed videoId="QLboT-YJw-I" title="Open Riverscapes Project in GIS with Viewer" />
-⏱️ < 20 minutes (first 7 all you actually need)
-
-
 <ToolsWrapper
   cards={[{
-    title: 'Riverscapes Viewer',
+    title: 'Riverscapes Viewer for QGIS',
     logoUrl: 'https://cdn.riverscapes.net/icons/products/viewer/viewer.svg',
-    toolUrl: 'https://viewer.riverscapes.net',
-    description: 'Documentation on using Riverscapes Viewer in QGIS or ArcPro',
+    toolUrl: 'https://viewer.riverscapes.net/software-help/help-qgis/#open-a-project',
+    description: 'Documentation on using Riverscapes Viewer in QGIS',
+  },
+  {
+    title: 'Riverscapes Viewer for ArcGIS Pro',
+    logoUrl: 'https://cdn.riverscapes.net/icons/products/viewer/viewer.svg',
+    toolUrl: 'https://viewer.riverscapes.net/software-help/help-arcpro',
+    description: 'Documentation on using Riverscapes Viewer in ArcGIS Pro',
   }]}
   cardsize='sm'
 />
 
-#### Open Riverscapes Project in QGIS with Riverscapes Viewer
-
-<YouTubeEmbed videoId="AlIohcMYB98" title="Open Riverscapes Project in QGIS with Viewer" />
-⏱️ 3 minutes
 
 #### Create a profile in QGIS
 
 <YouTubeEmbed videoId="Vduqk7KAJQY" title="Create a profile in QGIS" />
 ⏱️ 3 minutes
 
-------
-
-### Resources from Previous Versions of this Course
-
-
-#### Google Earth Files
-In a previous version of the class we allowed people to use [Google Earth Pro](https://www.google.com/earth/versions/download-thank-you/?usagestats=1) to compelte the profile part of the assignment. Here is a KMZ of mainstem:
-- [Logan River Watershed Prepped.kmz](https://usu.instructure.com/files/79946820/download?download_frd=1)
-
-
-#### Open KMZs in Google Earth Pro and view Profile
-
-<YouTubeEmbed videoId="Uhbob-qacso" title="Open KMZs in Google Earth Pro and view Profile" />
-⏱️ < 4 minutes
